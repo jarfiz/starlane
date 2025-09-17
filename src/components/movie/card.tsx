@@ -6,7 +6,7 @@ import Link from "next/link";
 const MovieCard = ({ movieData }: { movieData: MovieData }) => {
   console.log(movieData);
   return (
-    <div className="container mx-auto grid grid-cols-5 gap-4 px-4 py-40">
+    <div className="container mx-auto grid grid-cols-2 gap-3 px-4 py-40 md:grid-cols-3 md:gap-4 lg:grid-cols-4 lg:gap-6">
       {movieData.results.map((data) => (
         <Link key={data.id} href={`/movies/${data.id}`}>
           <figure className="group relative">
