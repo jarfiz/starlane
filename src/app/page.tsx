@@ -1,3 +1,5 @@
+import Movie from "@/components/movie";
+
 export default function page() {
-  return <div>StarLane Homepage</div>;
+  return <Movie />;
 }
