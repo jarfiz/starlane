@@ -1,5 +1,8 @@
+"use client";
+
 import { IMAGE_URL } from "@/components/movie/endpoint";
 import { MovieData } from "@/components/movie/movie";
+import { Heart } from "lucide-react";
 import Image from "next/image";
 import Link from "next/link";
 
@@ -22,6 +25,13 @@ const MovieCard = ({ movieData }: { movieData: MovieData }) => {
                 {data.title}
               </h1>
             </figcaption>
+            <Heart
+              onClick={(e) => {
+                e.preventDefault();
+                e.stopPropagation();
+              }}
+              className="absolute top-4 right-4 text-white hover:text-red-500"
+            />
           </figure>
         </Link>
       ))}
