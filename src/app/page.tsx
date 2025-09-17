@@ -1,3 +1,9 @@
+import Navbar from "@/components/navbar";
+
 export default function page() {
-  return <div>StarLane Homepage</div>;
+  return (
+    <div>
+      <Navbar />
+    </div>
+  );
 }

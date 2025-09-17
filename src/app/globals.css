@@ -1,1 +1,17 @@
 @import "tailwindcss";
+
+.btn {
+  @apply cursor-pointer rounded-sm border px-2.5 py-1 text-sm;
+}
+
+.login {
+  @apply text-white transition duration-200 hover:bg-white hover:text-black md:bg-white md:text-black md:hover:bg-black md:hover:text-white;
+}
+
+.register {
+  @apply bg-black text-white transition duration-200 hover:bg-white hover:text-black;
+}
+
+.icon {
+  @apply size-6 cursor-pointer md:hidden;
+}
